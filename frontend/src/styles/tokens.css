@@ -1,0 +1,104 @@
+/* Design tokens. Components use these roles, never raw hex, so the dark theme swaps in one place. */
+
+:root {
+  color-scheme: light;
+
+  --font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Surfaces */
+  --bg: #f4f5f7;
+  --glow: rgba(37, 125, 224, 0.1);
+  --surface: #ffffff;
+  --surface-2: #f8f9fb;
+  --surface-hover: #f1f3f6;
+  --border: rgba(16, 24, 40, 0.08);
+  --border-strong: rgba(16, 24, 40, 0.15);
+
+  /* Text */
+  --text: #15171c;
+  --text-2: #5b6170;
+  --text-3: #868c99;
+
+  /* Accent */
+  --accent: #2370cd;
+  --accent-hover: #1b64be;
+  --accent-soft: #eaf2fd;
+  --accent-text: #1757ac;
+  --ring: rgba(37, 125, 224, 0.4);
+
+  /* Feedback (status colors always ship with an icon or a label) */
+  --danger: #dc3c3d;
+  --danger-hover: #c53031;
+  --danger-soft: #fdeded;
+  --danger-text: #b42324;
+  --warning: #fbb315;
+  --good: #0aac23;
+  --success-text: #006c10;
+
+  /* Grade bands */
+  --band-very-good: var(--good);
+  --band-good: #257de0;
+  --band-satisfactory: var(--warning);
+  --band-failing: var(--danger);
+  --band-none: #b9bec8;
+
+  /* Charts */
+  --chart-1: #257de0;
+  --chart-track: #dbe9fb;
+  --chart-baseline: #c2c2c2;
+  --tooltip-bg: #15171c;
+  --tooltip-text: #ffffff;
+
+  /* Shape & depth */
+  --radius-sm: 8px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 8px 20px -6px rgba(16, 24, 40, 0.12), 0 2px 4px -2px rgba(16, 24, 40, 0.05);
+  --shadow-lg: 0 24px 48px -12px rgba(16, 24, 40, 0.25), 0 4px 10px -4px rgba(16, 24, 40, 0.08);
+
+  --sidebar-width: 252px;
+  --topbar-height: 64px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b0b0c;
+  --glow: rgba(51, 140, 237, 0.12);
+  --surface: #161618;
+  --surface-2: #1b1b1e;
+  --surface-hover: #232327;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.15);
+
+  --text: #efefef;
+  --text-2: #a3a3ab;
+  --text-3: #76767f;
+
+  --accent: #2370cd;
+  --accent-hover: #2b7ee0;
+  --accent-soft: rgba(51, 140, 237, 0.15);
+  --accent-text: #84b9f3;
+  --ring: rgba(51, 140, 237, 0.5);
+
+  --danger: #d23b3c;
+  --danger-hover: #e04a4b;
+  --danger-soft: rgba(235, 98, 99, 0.15);
+  --danger-text: #f08a8b;
+  --success-text: #53c556;
+
+  --band-good: #338ced;
+  --band-none: #55555c;
+
+  --chart-1: #338ced;
+  --chart-track: #1d2b3d;
+  --chart-baseline: #474747;
+  --tooltip-bg: #2a2a2e;
+  --tooltip-text: #efefef;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 20px -6px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 24px 48px -12px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
