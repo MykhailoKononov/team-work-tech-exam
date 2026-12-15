@@ -7,3 +7,4 @@ Student management website built as a collaborative development project.
 Student Management Website, a group project.
 
 - **Backend:** FastAPI. See [`backend/README.md`](backend/README.md) for setup and the API reference.
+- **Frontend:** React + Vite. See [`frontend/README.md`](frontend/README.md) for setup and features.
